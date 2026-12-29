@@ -1,0 +1,8 @@
+{
+  "name": "Remix My Locum Ledger",
+  "description": "Track locum shifts, monitor earnings over time, import Excel/CSV spreadsheets, export PDF payment statements, and manage local backups.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
